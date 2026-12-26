@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" font-family="'Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif" fill="#111">
+  <rect width="1600" height="900" fill="#fff"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#111"/></marker>
+  </defs>
+
+  <text x="60" y="50" font-size="30" font-weight="bold">青い線の高さは、ウォッチドッグの残り時間（下まで来ると時間切れ）</text>
+
+  <!-- 1. 正常 -->
+  <text x="60" y="120" font-size="32" font-weight="bold">正常</text>
+  <text x="60" y="160" font-size="24">main がキックする</text>
+  <g transform="translate(40,0)">
+  <path d="M340 250 H1540" stroke="#111" stroke-width="2"/>
+  <path d="M340 130 L500 190 V130 L660 190 V130 L820 190 V130 L980 190 V130 L1140 190 V130 L1300 190 V130 L1460 190" fill="none" stroke="#2563eb" stroke-width="5"/>
+  <g font-size="22" text-anchor="middle">
+    <text x="500" y="284">キック</text>
+    <text x="660" y="284">キック</text>
+    <text x="820" y="284">キック</text>
+    <text x="980" y="284">キック</text>
+    <text x="1140" y="284">キック</text>
+    <text x="1300" y="284">キック</text>
+  </g>
+  </g>
+
+  <!-- 2. 固まる -->
+  <text x="60" y="380" font-size="32" font-weight="bold">main が固まる</text>
+  <text x="60" y="420" font-size="24">キックが止まる</text>
+  <g transform="translate(40,0)">
+  <path d="M340 510 H1540" stroke="#111" stroke-width="2"/>
+  <path d="M340 390 L500 450 V390 L660 450 V390 L960 510 V390 L1260 510" fill="none" stroke="#2563eb" stroke-width="5"/>
+  <g stroke="#111" stroke-width="3" stroke-dasharray="8 6">
+    <path d="M760 350 V510"/>
+    <path d="M960 350 V540"/>
+    <path d="M1260 350 V540"/>
+  </g>
+  <rect x="1262" y="390" width="200" height="120" fill="#fee2e2" stroke="#111" stroke-width="3"/>
+  <g font-size="24" text-anchor="middle">
+    <text x="760" y="343">固まる</text>
+    <text x="960" y="343">1回目の時間切れ</text>
+    <text x="960" y="572">NMI で原因を記録</text>
+    <text x="1260" y="343">2回目の時間切れ</text>
+    <text x="1362" y="458" font-size="30">リセット</text>
+  </g>
+  </g>
+
+  <!-- 3. まちがい -->
+  <text x="60" y="660" font-size="32" font-weight="bold">まちがった入れ方</text>
+  <text x="60" y="700" font-size="24">タイマー割り込みでキック</text>
+  <g transform="translate(40,0)">
+  <path d="M340 790 H1540" stroke="#111" stroke-width="2"/>
+  <path d="M340 670 L440 708 V670 L540 708 V670 L640 708 V670 L740 708 V670 L840 708 V670 L940 708 V670 L1040 708 V670 L1140 708 V670 L1240 708 V670 L1340 708 V670 L1440 708 V670 L1540 708" fill="none" stroke="#2563eb" stroke-width="5"/>
+  <path d="M760 640 V790" stroke="#111" stroke-width="3" stroke-dasharray="8 6"/>
+  <g font-size="24" text-anchor="middle">
+    <text x="760" y="633">固まる</text>
+    <text x="1150" y="750">割り込みは動き続けるので、リセットされない</text>
+  </g>
+
+  <path d="M340 850 H1540" stroke="#111" stroke-width="3" marker-end="url(#a)"/>
+  <text x="940" y="885" font-size="24" text-anchor="middle">時間</text>
+  </g>
+</svg>

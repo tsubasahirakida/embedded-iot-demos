@@ -10,3 +10,5 @@ target/
 node_modules/
 dist/
 .DS_Store
+rtos/FreeRTOS-Kernel/
+zephyr/workspace/

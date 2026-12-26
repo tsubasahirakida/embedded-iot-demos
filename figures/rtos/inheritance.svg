@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="680" viewBox="0 0 1600 680" font-family="'Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif" fill="#111">
+  <rect width="1600" height="680" fill="#fff"/>
+  <defs>
+    <pattern id="w" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="16" height="16" fill="#fff"/>
+      <line x1="0" y1="0" x2="0" y2="16" stroke="#b91c1c" stroke-width="5"/>
+    </pattern>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0 0L10 5L0 10z" fill="#111"/></marker>
+  </defs>
+
+  <text x="40" y="52" font-size="36" font-weight="bold">mutex：鍵を持つ low が、一時的に優先度3になる</text>
+
+  <!-- x = 280 + ms * 11 -->
+  <g font-size="30" font-weight="bold">
+    <text x="40" y="165">high（優先度3）</text>
+    <text x="40" y="305">middle（優先度2）</text>
+    <text x="40" y="445">low（優先度1）</text>
+  </g>
+
+  <!-- high：3ミリ秒で待ち始め、10ミリ秒で鍵を取って終わる（仕事はほぼない） -->
+  <rect x="313" y="120" width="77" height="70" fill="url(#w)" stroke="#111" stroke-width="3"/>
+  <rect x="388" y="112" width="6" height="86" fill="#b91c1c"/>
+  <text x="420" y="165" font-size="28">鍵を待つのは6〜7ミリ秒。10ミリ秒で鍵を取る</text>
+
+  <!-- middle：7ミリ秒で起きるが走れず、10〜110ミリ秒で走る -->
+  <rect x="357" y="260" width="33" height="70" fill="#fff" stroke="#111" stroke-width="3" stroke-dasharray="8 6"/>
+  <rect x="390" y="260" width="1100" height="70" fill="#fde9c8" stroke="#111" stroke-width="3"/>
+  <text x="940" y="305" text-anchor="middle" font-size="28">鍵を使わない仕事（100ミリ秒）</text>
+
+  <!-- low -->
+  <rect x="280" y="400" width="33" height="70" fill="#dbeafe" stroke="#111" stroke-width="3"/>
+  <rect x="313" y="400" width="77" height="70" fill="#93c5fd" stroke="#111" stroke-width="3"/>
+  <line x1="313" y1="400" x2="313" y2="355" stroke="#111" stroke-width="3"/>
+  <text x="326" y="375" font-size="26">優先度3を受け継ぐ</text>
+  <text x="420" y="445" font-size="28">鍵を返すと、優先度1に戻る</text>
+
+  <path d="M282 495 L282 510 L388 510 L388 495" fill="none" stroke="#111" stroke-width="3"/>
+  <text x="282" y="548" font-size="28">low が鍵を持っている区間（約10ミリ秒）</text>
+
+  <line x1="280" y1="590" x2="1575" y2="590" stroke="#111" stroke-width="3" marker-end="url(#a)"/>
+  <g font-size="26" text-anchor="middle">
+    <text x="280" y="630">0</text>
+    <text x="830" y="630">50</text>
+    <text x="1380" y="630">100</text>
+    <text x="1540" y="665">ミリ秒</text>
+  </g>
+  <g stroke="#111" stroke-width="3">
+    <line x1="280" y1="580" x2="280" y2="600"/>
+    <line x1="830" y1="580" x2="830" y2="600"/>
+    <line x1="1380" y1="580" x2="1380" y2="600"/>
+  </g>
+</svg>

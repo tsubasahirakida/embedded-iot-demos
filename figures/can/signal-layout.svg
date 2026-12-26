@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="980" viewBox="0 0 1600 980" font-family="'Hiragino Sans', sans-serif">
+  <rect width="1600" height="980" fill="#ffffff"/>
+  <text x="40" y="52" font-size="32" font-weight="bold" fill="#111">VehicleStatus（ID 0x100）の8バイト：data = 9a 10 98 08 82 13 00 00</text>
+
+  <g font-size="26" fill="#333" text-anchor="middle">
+    <text x="290" y="110">bit 7</text><text x="390" y="110">bit 6</text><text x="490" y="110">bit 5</text><text x="590" y="110">bit 4</text>
+    <text x="690" y="110">bit 3</text><text x="790" y="110">bit 2</text><text x="890" y="110">bit 1</text><text x="990" y="110">bit 0</text>
+    <text x="140" y="110">位置</text>
+  </g>
+
+  <g font-size="28" fill="#111" text-anchor="middle">
+    <text x="140" y="178">byte 0 (9a)</text>
+    <text x="140" y="268">byte 1 (10)</text>
+    <text x="140" y="358">byte 2 (98)</text>
+    <text x="140" y="448">byte 3 (08)</text>
+    <text x="140" y="538">byte 4 (82)</text>
+    <text x="140" y="628">byte 5 (13)</text>
+    <text x="140" y="718">byte 6 (00)</text>
+    <text x="140" y="808">byte 7 (00)</text>
+  </g>
+
+  <!-- fills -->
+  <g stroke="none">
+    <rect x="240" y="124" width="800" height="180" fill="#cfe3ff"/>
+    <rect x="240" y="304" width="800" height="180" fill="#ffe2b3"/>
+    <rect x="240" y="484" width="800" height="90" fill="#d5f0c8"/>
+    <rect x="640" y="574" width="400" height="90" fill="#ecd9f5"/>
+    <rect x="540" y="574" width="100" height="90" fill="#ffc9c9"/>
+    <rect x="240" y="574" width="300" height="90" fill="#eeeeee"/>
+    <rect x="240" y="664" width="800" height="180" fill="#eeeeee"/>
+  </g>
+  <!-- grid -->
+  <g stroke="#555" stroke-width="2" fill="none">
+    <path d="M240 124H1040 M240 214H1040 M240 304H1040 M240 394H1040 M240 484H1040 M240 574H1040 M240 664H1040 M240 754H1040 M240 844H1040"/>
+    <path d="M240 124V844 M340 124V844 M440 124V844 M540 124V844 M640 124V844 M740 124V844 M840 124V844 M940 124V844 M1040 124V844"/>
+  </g>
+  <g stroke="#111" stroke-width="5" fill="none">
+    <rect x="240" y="124" width="800" height="180"/>
+    <rect x="240" y="304" width="800" height="180"/>
+    <rect x="240" y="484" width="800" height="90"/>
+    <rect x="640" y="574" width="400" height="90"/>
+    <rect x="540" y="574" width="100" height="90"/>
+  </g>
+
+  <!-- bit values: left is bit 7 -->
+  <g font-size="34" font-family="Menlo, monospace" fill="#111" text-anchor="middle">
+    <g transform="translate(0,182)"><text x="290">1</text><text x="390">0</text><text x="490">0</text><text x="590">1</text><text x="690">1</text><text x="790">0</text><text x="890">1</text><text x="990">0</text></g>
+    <g transform="translate(0,272)"><text x="290">0</text><text x="390">0</text><text x="490">0</text><text x="590">1</text><text x="690">0</text><text x="790">0</text><text x="890">0</text><text x="990">0</text></g>
+    <g transform="translate(0,362)"><text x="290">1</text><text x="390">0</text><text x="490">0</text><text x="590">1</text><text x="690">1</text><text x="790">0</text><text x="890">0</text><text x="990">0</text></g>
+    <g transform="translate(0,452)"><text x="290">0</text><text x="390">0</text><text x="490">0</text><text x="590">0</text><text x="690">1</text><text x="790">0</text><text x="890">0</text><text x="990">0</text></g>
+    <g transform="translate(0,542)"><text x="290">1</text><text x="390">0</text><text x="490">0</text><text x="590">0</text><text x="690">0</text><text x="790">0</text><text x="890">1</text><text x="990">0</text></g>
+    <g transform="translate(0,632)"><text x="290">0</text><text x="390">0</text><text x="490">0</text><text x="590">1</text><text x="690">0</text><text x="790">0</text><text x="890">1</text><text x="990">1</text></g>
+    <g transform="translate(0,722)"><text x="290">0</text><text x="390">0</text><text x="490">0</text><text x="590">0</text><text x="690">0</text><text x="790">0</text><text x="890">0</text><text x="990">0</text></g>
+    <g transform="translate(0,812)"><text x="290">0</text><text x="390">0</text><text x="490">0</text><text x="590">0</text><text x="690">0</text><text x="790">0</text><text x="890">0</text><text x="990">0</text></g>
+  </g>
+
+  <!-- labels -->
+  <g font-size="28" fill="#111">
+    <text x="1070" y="190">Speed（16ビット）</text>
+    <text x="1070" y="234">0x109a = 4250</text>
+    <text x="1070" y="278">4250 × 0.01 = 42.5 km/h</text>
+    <text x="1070" y="380">Rpm（16ビット）</text>
+    <text x="1070" y="424">0x0898 = 2200 rpm</text>
+    <text x="1070" y="522">CoolantTemp：0x82 = 130</text>
+    <text x="1070" y="562">130 − 40 = 90 ℃</text>
+    <text x="1070" y="618">Gear（bit 0〜3）：0011 = 3</text>
+    <text x="1070" y="658">Brake（bit 4）：1</text>
+    <text x="1070" y="770">灰色は使っていないビット</text>
+  </g>
+  <text x="40" y="920" font-size="26" fill="#333">各行は左が bit 7、右が bit 0。DBC の開始ビットは byte 0 の bit 0 を 0 番として数える（この例は全部リトルエンディアン）。</text>
+</svg>

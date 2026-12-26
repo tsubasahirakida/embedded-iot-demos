@@ -1,0 +1,2 @@
+# ルートの .gitignore の bin/ は src/bin まで無視するので、打ち消す
+!src/bin/

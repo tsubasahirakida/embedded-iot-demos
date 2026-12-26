@@ -1,0 +1,12 @@
+gdb-remote 127.0.0.1:1234
+breakpoint set --name main
+continue
+breakpoint set --file app.c --line 24
+continue
+thread step-over
+thread step-over
+frame variable step total
+target variable ticks
+memory read --size 4 --format x --count 3 0x40004000
+register read pc sp
+process detach

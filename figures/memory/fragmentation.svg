@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="760" viewBox="0 0 1600 760" font-family="'Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif" fill="#111">
+  <rect width="1600" height="760" fill="#fff"/>
+
+  <g font-size="30" font-weight="bold">
+    <text x="80" y="60">1. 8 KB のヒープに、2 KB を4つ確保する</text>
+    <text x="80" y="270">2. B と D を解放する。空きは合計 4 KB</text>
+    <text x="80" y="480">3. 3 KB を確保しようとすると、失敗する</text>
+  </g>
+
+  <g stroke="#111" stroke-width="3">
+    <g fill="#ede9fe">
+      <rect x="80" y="90" width="360" height="100"/>
+      <rect x="440" y="90" width="360" height="100"/>
+      <rect x="800" y="90" width="360" height="100"/>
+      <rect x="1160" y="90" width="360" height="100"/>
+      <rect x="80" y="300" width="360" height="100"/>
+      <rect x="800" y="300" width="360" height="100"/>
+      <rect x="80" y="510" width="360" height="100"/>
+      <rect x="800" y="510" width="360" height="100"/>
+    </g>
+    <g fill="#f4f4f5">
+      <rect x="440" y="300" width="360" height="100"/>
+      <rect x="1160" y="300" width="360" height="100"/>
+      <rect x="440" y="510" width="360" height="100"/>
+      <rect x="1160" y="510" width="360" height="100"/>
+    </g>
+    <rect x="440" y="640" width="540" height="80" fill="#fee2e2" stroke-dasharray="14 8"/>
+  </g>
+
+  <g font-size="28" text-anchor="middle">
+    <text x="260" y="150">A（2 KB）</text>
+    <text x="620" y="150">B（2 KB）</text>
+    <text x="980" y="150">C（2 KB）</text>
+    <text x="1340" y="150">D（2 KB）</text>
+    <text x="260" y="360">A</text>
+    <text x="620" y="360" fill="#555">空き 2 KB</text>
+    <text x="980" y="360">C</text>
+    <text x="1340" y="360" fill="#555">空き 2 KB</text>
+    <text x="260" y="570">A</text>
+    <text x="620" y="570" fill="#555">空き 2 KB</text>
+    <text x="980" y="570">C</text>
+    <text x="1340" y="570" fill="#555">空き 2 KB</text>
+    <text x="710" y="690">3 KB の要求：どの空きにも入らない</text>
+  </g>
+</svg>

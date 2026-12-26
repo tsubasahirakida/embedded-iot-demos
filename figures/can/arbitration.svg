@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="760" viewBox="0 0 1600 760" font-family="'Hiragino Sans', sans-serif">
+  <rect width="1600" height="760" fill="#ffffff"/>
+  <text x="40" y="52" font-size="32" font-weight="bold" fill="#111">2つの ECU が同時に送り始めたとき（11ビットの ID を上の桁から送る）</text>
+  <text x="40" y="100" font-size="26" fill="#333">0 はドミナント（優勢）、1 はレセシブ（劣勢）。どちらかが 0 を出すと、バスは 0 になる。</text>
+
+  <g font-size="24" fill="#333" text-anchor="middle">
+    <text x="480" y="170">1</text><text x="580" y="170">2</text><text x="680" y="170">3</text><text x="780" y="170">4</text><text x="880" y="170">5</text><text x="980" y="170">6</text>
+    <text x="1080" y="170">7</text><text x="1180" y="170">8</text><text x="1280" y="170">9</text><text x="1380" y="170">10</text><text x="1480" y="170">11</text>
+    <text x="220" y="170">何ビット目か</text>
+  </g>
+
+  <rect x="930" y="184" width="100" height="400" fill="#fff0b8"/>
+
+  <g stroke="#555" stroke-width="2" fill="none">
+    <path d="M430 190H1530 M430 290H1530 M430 320H1530 M430 420H1530 M430 450H1530 M430 550H1530"/>
+    <path d="M430 190V290 M530 190V290 M630 190V290 M730 190V290 M830 190V290 M930 190V290 M1030 190V290 M1130 190V290 M1230 190V290 M1330 190V290 M1430 190V290 M1530 190V290"/>
+    <path d="M430 320V420 M530 320V420 M630 320V420 M730 320V420 M830 320V420 M930 320V420 M1030 320V420 M1530 320V420"/>
+    <path d="M430 450V550 M530 450V550 M630 450V550 M730 450V550 M830 450V550 M930 450V550 M1030 450V550 M1130 450V550 M1230 450V550 M1330 450V550 M1430 450V550 M1530 450V550"/>
+  </g>
+
+  <g font-size="28" fill="#111">
+    <text x="40" y="236">ECU A が送るビット</text><text x="40" y="274">ID = 0x100</text>
+    <text x="40" y="366">ECU B が送るビット</text><text x="40" y="404">ID = 0x120</text>
+    <text x="40" y="508">バスに出る値</text>
+  </g>
+
+  <g font-size="40" font-family="Menlo, monospace" fill="#111" text-anchor="middle">
+    <g transform="translate(0,254)"><text x="480">0</text><text x="580">0</text><text x="680">1</text><text x="780">0</text><text x="880">0</text><text x="980">0</text><text x="1080">0</text><text x="1180">0</text><text x="1280">0</text><text x="1380">0</text><text x="1480">0</text></g>
+    <g transform="translate(0,384)"><text x="480">0</text><text x="580">0</text><text x="680">1</text><text x="780">0</text><text x="880">0</text><text x="980">1</text></g>
+    <g transform="translate(0,514)"><text x="480">0</text><text x="580">0</text><text x="680">1</text><text x="780">0</text><text x="880">0</text><text x="980">0</text><text x="1080">0</text><text x="1180">0</text><text x="1280">0</text><text x="1380">0</text><text x="1480">0</text></g>
+  </g>
+  <g font-size="26" fill="#777" text-anchor="middle">
+    <text x="1280" y="380">B は送るのをやめ、受信に回る</text>
+  </g>
+
+  <g font-size="28" fill="#111">
+    <text x="40" y="640">6ビット目で、B は 1 を出したのにバスは 0 になる。B は負けたと分かり、そこから先を送らない。</text>
+    <text x="40" y="690">A のメッセージは壊れずに最後まで届く。B はバスが空いてから送り直す。</text>
+  </g>
+</svg>

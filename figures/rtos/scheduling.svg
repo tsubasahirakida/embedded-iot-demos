@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" font-family="'Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif" fill="#111">
+  <rect width="1600" height="900" fill="#fff"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0 0L10 5L0 10z" fill="#111"/></marker>
+  </defs>
+
+  <text x="40" y="52" font-size="36" font-weight="bold">長い処理の途中で、急ぎの用事が来たら（時間は左から右）</text>
+
+  <!-- 用事が来た時刻 -->
+  <line x1="600" y1="110" x2="600" y2="835" stroke="#b91c1c" stroke-width="3" stroke-dasharray="10 8"/>
+  <path d="M586 80 L614 80 L600 108 Z" fill="#b91c1c"/>
+  <text x="626" y="102" font-size="28" fill="#b91c1c">急ぎの用事が来る</text>
+
+  <!-- 1. スーパーループ -->
+  <text x="40" y="170" font-size="32" font-weight="bold">main のループ</text>
+  <text x="40" y="212" font-size="26">順番が来るまで待つ</text>
+  <g stroke="#111" stroke-width="3">
+    <rect x="360" y="140" width="640" height="90" fill="#dbeafe"/>
+    <rect x="1000" y="140" width="240" height="90" fill="#e0f2e9"/>
+    <rect x="1240" y="140" width="160" height="90" fill="#fca5a5"/>
+  </g>
+  <g font-size="28" text-anchor="middle">
+    <text x="680" y="195">長い処理（画面の更新）</text>
+    <text x="1120" y="195">次の処理</text>
+    <text x="1320" y="195">急ぎ</text>
+  </g>
+  <line x1="600" y1="262" x2="1236" y2="262" stroke="#111" stroke-width="3" marker-end="url(#a)"/>
+  <text x="920" y="300" text-anchor="middle" font-size="28">待ち時間が長い</text>
+
+  <!-- 2. JavaScript -->
+  <text x="40" y="400" font-size="32" font-weight="bold">JavaScript</text>
+  <text x="40" y="442" font-size="26">今の関数が終わるまで待つ</text>
+  <g stroke="#111" stroke-width="3">
+    <rect x="360" y="370" width="640" height="90" fill="#dbeafe"/>
+    <rect x="1000" y="370" width="160" height="90" fill="#fca5a5"/>
+    <rect x="1160" y="370" width="240" height="90" fill="#e0f2e9"/>
+  </g>
+  <g font-size="28" text-anchor="middle">
+    <text x="680" y="425">長い関数（await なし）</text>
+    <text x="1080" y="425">急ぎ</text>
+    <text x="1280" y="425">次の処理</text>
+  </g>
+  <line x1="600" y1="492" x2="996" y2="492" stroke="#111" stroke-width="3" marker-end="url(#a)"/>
+  <text x="800" y="530" text-anchor="middle" font-size="28">関数の残りの分だけ待つ</text>
+
+  <!-- 3. RTOS -->
+  <text x="40" y="640" font-size="32" font-weight="bold">RTOS</text>
+  <text x="40" y="682" font-size="26">優先度が高ければ、中断する</text>
+  <text x="330" y="635" font-size="26" text-anchor="end">高</text>
+  <text x="330" y="755" font-size="26" text-anchor="end">低</text>
+  <g stroke="#111" stroke-width="3">
+    <rect x="600" y="590" width="160" height="80" fill="#fca5a5"/>
+    <rect x="360" y="710" width="240" height="80" fill="#dbeafe"/>
+    <rect x="760" y="710" width="400" height="80" fill="#dbeafe"/>
+    <rect x="600" y="710" width="160" height="80" fill="#fff" stroke-dasharray="8 8"/>
+  </g>
+  <g font-size="28" text-anchor="middle">
+    <text x="680" y="640">急ぎ</text>
+    <text x="480" y="760">長い処理</text>
+    <text x="680" y="760" fill="#555">中断</text>
+    <text x="960" y="760">長い処理の続き</text>
+  </g>
+  <text x="780" y="640" font-size="28">すぐに走る</text>
+  <line x1="360" y1="845" x2="1540" y2="845" stroke="#111" stroke-width="3" marker-end="url(#a)"/>
+  <text x="1540" y="885" text-anchor="end" font-size="26">時間</text>
+</svg>

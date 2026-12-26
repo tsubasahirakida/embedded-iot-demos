@@ -1,0 +1,2 @@
+python-can[multicast]==4.7.0
+cantools==46.0.0

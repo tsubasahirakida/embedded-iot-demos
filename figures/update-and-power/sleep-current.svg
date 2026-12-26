@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" font-family="Hiragino Sans, sans-serif">
+  <rect width="1600" height="900" fill="#ffffff"/>
+  <text x="60" y="70" font-size="36" font-weight="bold" fill="#111">10分ごとに2秒起きる機器の電流（模式図。縦横の長さは比例していない）</text>
+
+  <!-- axes -->
+  <line x1="160" y1="520" x2="1540" y2="520" stroke="#111" stroke-width="3"/>
+  <line x1="160" y1="130" x2="160" y2="520" stroke="#111" stroke-width="3"/>
+  <text x="60" y="130" font-size="28" fill="#111">電流</text>
+  <text x="1480" y="570" font-size="28" fill="#111">時間</text>
+
+  <!-- waveform -->
+  <path d="M160 500 H260 V180 H330 V500 H850 V180 H920 V500 H1440 V180 H1510 V500 H1530" fill="none" stroke="#1f5fbf" stroke-width="7"/>
+
+  <text x="345" y="200" font-size="30" fill="#111">起きている 2秒</text>
+  <text x="345" y="244" font-size="30" fill="#111">80 mA（仮の数字）</text>
+  <text x="390" y="420" font-size="30" fill="#111">寝ている 約10分</text>
+  <text x="390" y="464" font-size="30" fill="#111">10 µA（データシートの値）</text>
+
+  <line x1="295" y1="540" x2="885" y2="540" stroke="#555" stroke-width="3"/>
+  <line x1="295" y1="526" x2="295" y2="554" stroke="#555" stroke-width="3"/>
+  <line x1="885" y1="526" x2="885" y2="554" stroke="#555" stroke-width="3"/>
+  <text x="590" y="585" font-size="28" text-anchor="middle" fill="#111">1回の周期 10分</text>
+
+  <!-- share bars -->
+  <text x="60" y="672" font-size="32" font-weight="bold" fill="#111">時間の割合</text>
+  <rect x="340" y="640" width="6" height="46" fill="#e8900c"/>
+  <rect x="346" y="640" width="1194" height="46" fill="#c9ccd3"/>
+  <text x="362" y="673" font-size="28" fill="#111">寝ている 99.7%（左端の細い線が起きている 0.3%）</text>
+
+  <text x="60" y="782" font-size="32" font-weight="bold" fill="#111">使う電気の割合</text>
+  <rect x="340" y="750" width="1156" height="46" fill="#e8900c"/>
+  <rect x="1496" y="750" width="44" height="46" fill="#c9ccd3"/>
+  <text x="362" y="783" font-size="28" fill="#111">起きている 96%</text>
+  <text x="1540" y="840" font-size="28" text-anchor="end" fill="#111">寝ている 4%</text>
+</svg>

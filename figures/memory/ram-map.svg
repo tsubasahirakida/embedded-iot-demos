@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" font-family="'Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif" fill="#111">
+  <rect width="1600" height="900" fill="#fff"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#111"/></marker>
+  </defs>
+
+  <text x="640" y="55" text-anchor="middle" font-size="34" font-weight="bold">RAM の中身</text>
+
+  <g stroke="#111" stroke-width="3">
+    <rect x="360" y="90" width="560" height="120" fill="#fde9c8"/>
+    <rect x="360" y="210" width="560" height="170" fill="#ede9fe"/>
+    <rect x="360" y="380" width="560" height="120" fill="#fff" stroke-dasharray="14 8"/>
+    <rect x="360" y="500" width="560" height="190" fill="#f4f4f5"/>
+    <rect x="360" y="690" width="560" height="150" fill="#fee2e2"/>
+  </g>
+
+  <g font-size="30" text-anchor="middle">
+    <text x="640" y="145">data</text>
+    <text x="640" y="185" font-size="26">初期値がある変数</text>
+    <text x="640" y="285">bss</text>
+    <text x="640" y="325" font-size="26">初期値がない変数、固定長の配列</text>
+    <text x="640" y="430">ヒープ（malloc を使う場合だけ）</text>
+    <text x="640" y="470" font-size="26">この本のデモにはない</text>
+    <text x="640" y="575" fill="#555">空き</text>
+    <text x="640" y="760">スタック</text>
+    <text x="640" y="800" font-size="26">関数の戻り先、関数の中の変数</text>
+  </g>
+  <path d="M640 685 L640 605" stroke="#111" stroke-width="7" marker-end="url(#a)"/>
+
+  <g font-size="26" text-anchor="end">
+    <text x="345" y="100">番地の小さいほう</text>
+    <text x="345" y="132" font-family="Menlo,monospace">0x20000000</text>
+    <text x="345" y="820">番地の大きいほう</text>
+    <text x="345" y="852" font-family="Menlo,monospace">0x20004000</text>
+  </g>
+
+  <g fill="none" stroke="#111" stroke-width="3">
+    <path d="M950 95 h25 v280 h-25"/>
+    <path d="M950 505 h25 v330 h-25"/>
+  </g>
+  <g font-size="30">
+    <text x="1000" y="220" font-weight="bold">ビルドした時点で</text>
+    <text x="1000" y="262" font-weight="bold">大きさが決まる</text>
+    <text x="1000" y="304" font-size="26">size コマンドで分かる</text>
+    <text x="1000" y="640" font-weight="bold">実行してみないと</text>
+    <text x="1000" y="682" font-weight="bold">どこまで使うか分からない</text>
+    <text x="1000" y="724" font-size="26">超えても、小さい番地へそのまま進む</text>
+  </g>
+
+  <text x="800" y="885" font-size="24" text-anchor="middle" fill="#555">箱の高さは大きさに比例していません</text>
+</svg>
