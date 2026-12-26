@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="640" viewBox="0 0 1600 640" font-family="'Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif" fill="#111">
+  <rect width="1600" height="640" fill="#fff"/>
+  <text x="800" y="60" text-anchor="middle" font-size="36" font-weight="bold">CTRL レジスタの下位7ビット（UART の CTRL）</text>
+
+  <g stroke="#111" stroke-width="3">
+    <rect x="100" y="150" width="200" height="220" fill="#f4f4f5"/>
+    <rect x="300" y="150" width="200" height="220" fill="#f4f4f5"/>
+    <rect x="500" y="150" width="200" height="220" fill="#f4f4f5"/>
+    <rect x="700" y="150" width="200" height="220" fill="#ede9fe"/>
+    <rect x="900" y="150" width="200" height="220" fill="#ede9fe"/>
+    <rect x="1100" y="150" width="200" height="220" fill="#e0f2e9"/>
+    <rect x="1300" y="150" width="200" height="220" fill="#fde9c8"/>
+  </g>
+
+  <g font-size="30" text-anchor="middle" font-family="Menlo,monospace">
+    <text x="200" y="130">bit6</text><text x="400" y="130">bit5</text><text x="600" y="130">bit4</text>
+    <text x="800" y="130">bit3</text><text x="1000" y="130">bit2</text><text x="1200" y="130">bit1</text><text x="1400" y="130">bit0</text>
+  </g>
+
+  <g font-size="26" text-anchor="middle">
+    <text x="200" y="245">テスト用の</text><text x="200" y="285">高速送信</text>
+    <text x="400" y="245">受信あふれ</text><text x="400" y="285">割り込み</text>
+    <text x="600" y="245">送信あふれ</text><text x="600" y="285">割り込み</text>
+    <text x="800" y="245">受信</text><text x="800" y="285">割り込み</text>
+    <text x="1000" y="245">送信</text><text x="1000" y="285">割り込み</text>
+    <text x="1200" y="245">受信</text><text x="1200" y="285">有効</text>
+    <text x="1400" y="245">送信</text><text x="1400" y="285">有効</text>
+  </g>
+
+  <g font-size="28" text-anchor="middle" font-family="Menlo,monospace">
+    <text x="200" y="420">0x40</text><text x="400" y="420">0x20</text><text x="600" y="420">0x10</text>
+    <text x="800" y="420">0x08</text><text x="1000" y="420">0x04</text><text x="1200" y="420">0x02</text><text x="1400" y="420">0x01</text>
+  </g>
+
+  <text x="800" y="500" text-anchor="middle" font-size="28">下の数は、そのビットだけを立てたときの値（1 &lt;&lt; ビット番号）</text>
+  <text x="800" y="555" text-anchor="middle" font-size="28">例：送信有効と受信有効の両方を立てると 0x01 | 0x02 = 0x03</text>
+  <text x="800" y="610" text-anchor="middle" font-size="22" fill="#555">Arm「Cortex-M System Design Kit Technical Reference Manual」の Table 4-7 をもとに作成</text>
+</svg>

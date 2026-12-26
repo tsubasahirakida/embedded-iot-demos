@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1040" viewBox="0 0 1600 1040" font-family="'Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif" fill="#111">
+  <rect width="1600" height="1040" fill="#fff"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#111"/></marker>
+  </defs>
+
+  <g stroke="#111" stroke-width="3" fill="#dbeafe">
+    <rect x="60" y="110" width="200" height="300"/>
+    <rect x="860" y="110" width="200" height="300"/>
+    <rect x="60" y="610" width="200" height="340"/>
+    <rect x="860" y="610" width="200" height="340"/>
+  </g>
+  <g font-size="28" text-anchor="middle">
+    <text x="160" y="265">マイコン</text><text x="960" y="265">マイコン</text>
+    <text x="160" y="785">マイコン</text><text x="960" y="785">マイコン</text>
+  </g>
+
+  <g font-size="34" font-weight="bold">
+    <text x="60" y="70">GPIO：1本の線の High / Low</text>
+    <text x="860" y="70">UART：1対1、クロックの線なし</text>
+    <text x="60" y="560">I2C：2本の線を共有、アドレスで選ぶ</text>
+    <text x="860" y="560">SPI：部品ごとに選択線（CS）</text>
+  </g>
+
+  <!-- GPIO -->
+  <g stroke="#111" stroke-width="3" fill="#fde9c8">
+    <rect x="540" y="210" width="180" height="100"/>
+    <rect x="1340" y="110" width="200" height="300"/>
+  </g>
+  <g font-size="28" text-anchor="middle">
+    <text x="630" y="270">LED</text>
+    <text x="1440" y="250">別の機器</text><text x="1440" y="290" font-size="24">（PC など）</text>
+  </g>
+  <path d="M260 260 L535 260" stroke="#111" stroke-width="4" marker-end="url(#a)" fill="none"/>
+  <text x="400" y="245" font-size="24" text-anchor="middle">出力 1本</text>
+
+  <!-- UART -->
+  <path d="M1060 200 L1335 200" stroke="#111" stroke-width="4" marker-end="url(#a)" fill="none"/>
+  <path d="M1340 320 L1065 320" stroke="#111" stroke-width="4" marker-end="url(#a)" fill="none"/>
+  <g font-size="24">
+    <text x="1075" y="170">TX（送る）</text><text x="1325" y="170" text-anchor="end">RX</text>
+    <text x="1075" y="365">RX（受ける）</text><text x="1325" y="365" text-anchor="end">TX</text>
+  </g>
+
+  <!-- I2C -->
+  <g stroke="#111" stroke-width="4" fill="none">
+    <path d="M260 730 L760 730"/>
+    <path d="M260 820 L760 820"/>
+    <path d="M400 730 L400 880 M460 820 L460 880 M610 730 L610 880 M670 820 L670 880"/>
+    <path d="M720 730 L720 690 M750 820 L750 690 M720 640 L720 620 M750 640 L750 620 M700 620 L770 620"/>
+  </g>
+  <g stroke="#111" stroke-width="3" fill="#fff">
+    <rect x="710" y="640" width="20" height="50"/>
+    <rect x="740" y="640" width="20" height="50"/>
+  </g>
+  <g fill="#111"><circle cx="400" cy="730" r="8"/><circle cx="460" cy="820" r="8"/><circle cx="610" cy="730" r="8"/><circle cx="670" cy="820" r="8"/><circle cx="720" cy="730" r="8"/><circle cx="750" cy="820" r="8"/></g>
+  <g stroke="#111" stroke-width="3" fill="#fde9c8">
+    <rect x="350" y="880" width="160" height="90"/>
+    <rect x="560" y="880" width="160" height="90"/>
+  </g>
+  <g font-size="24" text-anchor="middle">
+    <text x="430" y="920">センサー</text><text x="430" y="952" font-size="22">アドレス A</text>
+    <text x="640" y="920">表示器</text><text x="640" y="952" font-size="22">アドレス B</text>
+    <text x="300" y="720">SCL</text><text x="300" y="810">SDA</text>
+    <text x="490" y="640" font-size="22">抵抗で電源につなぐ（プルアップ）</text>
+    <text x="735" y="610" font-size="22">電源</text>
+  </g>
+
+  <!-- SPI -->
+  <g stroke="#111" fill="none">
+    <path d="M1060 680 L1430 680 M1180 680 L1180 880 M1430 680 L1430 880" stroke-width="12"/>
+    <path d="M1060 780 L1230 780 L1230 880" stroke-width="3"/>
+    <path d="M1060 840 L1480 840 L1480 880" stroke-width="3"/>
+  </g>
+  <g stroke="#111" stroke-width="3" fill="#fde9c8">
+    <rect x="1140" y="880" width="160" height="90"/>
+    <rect x="1390" y="880" width="160" height="90"/>
+  </g>
+  <g font-size="22">
+    <text x="1070" y="630">SCK・MOSI・MISO の3本</text>
+    <text x="1070" y="660">（全部品で共有）</text>
+    <text x="1070" y="770">CS1</text>
+    <text x="1070" y="830">CS2</text>
+  </g>
+  <g font-size="24" text-anchor="middle">
+    <text x="1220" y="933">部品1</text>
+    <text x="1470" y="933">部品2</text>
+  </g>
+
+  <text x="800" y="1020" font-size="24" text-anchor="middle" fill="#555">電源と GND（電圧の基準）の線は省いています。MOSI はマイコンから部品へ、MISO は部品からマイコンへの線です</text>
+</svg>

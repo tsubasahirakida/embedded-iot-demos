@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" font-family="'Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif" fill="#111">
+  <rect width="1600" height="900" fill="#fff"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#111"/></marker>
+  </defs>
+
+  <text x="450" y="55" text-anchor="middle" font-size="34" font-weight="bold">CPU から見た番地</text>
+  <text x="1210" y="55" text-anchor="middle" font-size="34" font-weight="bold">UART0 の中のレジスタ</text>
+
+  <g stroke="#111" stroke-width="3">
+    <rect x="260" y="90" width="420" height="170" fill="#e0f2e9"/>
+    <rect x="260" y="260" width="420" height="170" fill="#ede9fe"/>
+    <rect x="260" y="430" width="420" height="270" fill="#fde9c8"/>
+    <rect x="260" y="700" width="420" height="70" fill="#f4f4f5"/>
+    <rect x="260" y="770" width="420" height="100" fill="#dbeafe"/>
+  </g>
+
+  <g font-size="28" text-anchor="middle">
+    <text x="470" y="165">コード</text>
+    <text x="470" y="205" font-size="24">（フラッシュメモリの役）</text>
+    <text x="470" y="355">RAM</text>
+    <text x="470" y="470">周辺機器のレジスタ</text>
+    <text x="470" y="745" fill="#555">（省略）</text>
+    <text x="470" y="815">CPU 内蔵の周辺機器</text>
+    <text x="470" y="852" font-size="24">SysTick など</text>
+  </g>
+
+  <g stroke="#111" stroke-width="2" fill="#fff">
+    <rect x="275" y="495" width="390" height="52"/>
+    <rect x="275" y="562" width="390" height="52"/>
+    <rect x="275" y="629" width="390" height="52"/>
+  </g>
+  <g font-size="24" text-anchor="middle">
+    <text x="470" y="530">UART0：0x40004000</text>
+    <text x="470" y="597">UART1：0x40005000</text>
+    <text x="470" y="664">FPGAIO（LED）：0x40028000</text>
+  </g>
+
+  <g font-size="26" text-anchor="end" font-family="Menlo,monospace">
+    <text x="245" y="100">0x00000000</text>
+    <text x="245" y="270">0x20000000</text>
+    <text x="245" y="440">0x40000000</text>
+    <text x="245" y="780">0xE0000000</text>
+  </g>
+
+  <path d="M665 521 L 900 200" fill="none" stroke="#111" stroke-width="4" marker-end="url(#a)"/>
+
+  <g stroke="#111" stroke-width="3" fill="#fff7ea">
+    <rect x="910" y="100" width="640" height="120"/>
+    <rect x="910" y="220" width="640" height="120"/>
+    <rect x="910" y="340" width="640" height="120"/>
+    <rect x="910" y="460" width="640" height="70" fill="#f4f4f5"/>
+    <rect x="910" y="530" width="640" height="120"/>
+  </g>
+  <g font-size="28">
+    <text x="935" y="150" font-family="Menlo,monospace">+0x00  DATA</text>
+    <text x="935" y="195" font-size="24">書くと送る。読むと受け取った文字</text>
+    <text x="935" y="270" font-family="Menlo,monospace">+0x04  STATE</text>
+    <text x="935" y="315" font-size="24">送信・受信のバッファの状態</text>
+    <text x="935" y="390" font-family="Menlo,monospace">+0x08  CTRL</text>
+    <text x="935" y="435" font-size="24">送信・受信を有効にする、割り込みの設定</text>
+    <text x="935" y="505" font-size="24" fill="#555">+0x0C  割り込みの状態（この章では使わない）</text>
+    <text x="935" y="580" font-family="Menlo,monospace">+0x10  BAUDDIV</text>
+    <text x="935" y="625" font-size="24">通信速度を決める値</text>
+  </g>
+
+  <text x="1230" y="710" font-size="26" text-anchor="middle">番地 = UART0 の先頭 0x40004000 + 左の数</text>
+  <text x="800" y="893" font-size="22" text-anchor="middle" fill="#555">箱の高さは大きさに比例していません</text>
+</svg>
