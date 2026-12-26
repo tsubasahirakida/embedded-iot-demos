@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>温度モニタ dev-001</title>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>温度モニタ <small>dev-001</small></h1>
+        <p id="status" class="badge unknown">ブローカーに未接続</p>
+      </header>
+
+      <section id="now" class="cards">
+        <div class="card">
+          <h2>温度</h2>
+          <p class="big"><span id="temp">--.-</span> ℃</p>
+        </div>
+        <div class="card">
+          <h2>機器の LED</h2>
+          <p class="big"><span id="led" class="led"></span><span id="led-text">--</span></p>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>直近60回の測定値</h2>
+        <svg id="chart" viewBox="0 0 600 200" role="img" aria-label="温度の推移"></svg>
+      </section>
+
+      <form id="threshold-form" class="card">
+        <label for="threshold">しきい値（℃）</label>
+        <input id="threshold" type="number" step="0.1" min="-40" max="125" value="28.0" required />
+        <button type="submit">機器に送る</button>
+        <span id="sent">まだ送っていない</span>
+      </form>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

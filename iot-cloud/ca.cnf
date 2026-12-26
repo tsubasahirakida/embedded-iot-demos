@@ -1,0 +1,21 @@
+# openssl ca（失効リストの作成）の設定
+[ ca ]
+default_ca = demo
+
+[ demo ]
+database         = certs/index.txt
+default_md       = sha256
+default_crl_days = 30
+
+# openssl req（CA 証明書の作成）の設定
+[ req ]
+distinguished_name = dn
+x509_extensions    = v3_ca
+
+[ dn ]
+
+[ v3_ca ]
+basicConstraints       = critical, CA:TRUE
+keyUsage               = critical, keyCertSign, cRLSign
+subjectKeyIdentifier   = hash
+authorityKeyIdentifier = keyid

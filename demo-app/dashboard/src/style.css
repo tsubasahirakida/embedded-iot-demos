@@ -1,0 +1,133 @@
+body {
+  margin: 0;
+  background: #f4f5f7;
+  color: #1c1e21;
+  font-family: system-ui, sans-serif;
+}
+
+main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 16px;
+  display: grid;
+  gap: 12px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+h1 {
+  font-size: 22px;
+}
+
+h2 {
+  font-size: 14px;
+  margin: 0 0 8px;
+  color: #555;
+}
+
+.badge {
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-weight: bold;
+}
+
+.online {
+  background: #d3f2d8;
+  color: #14591f;
+}
+
+.offline {
+  background: #ffd9d6;
+  color: #8a1c13;
+}
+
+.unknown {
+  background: #e3e3e3;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.stale {
+  opacity: 0.4;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 14px 16px;
+}
+
+.big {
+  font-size: 36px;
+  margin: 0;
+}
+
+.led {
+  display: inline-block;
+  width: 24px;
+  height: 24px;
+  margin-right: 10px;
+  border-radius: 50%;
+  background: #ccc;
+}
+
+.led.on {
+  background: #22b53a;
+  box-shadow: 0 0 10px #22b53a;
+}
+
+svg {
+  width: 100%;
+}
+
+svg text {
+  font-size: 11px;
+  fill: #666;
+}
+
+.grid {
+  stroke: #e5e5e5;
+}
+
+.limit {
+  stroke: #d93025;
+  stroke-dasharray: 6 4;
+}
+
+.temp {
+  fill: none;
+  stroke: #1a73e8;
+  stroke-width: 2.5;
+}
+
+form {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+input {
+  width: 90px;
+  font-size: 16px;
+  padding: 4px 8px;
+}
+
+button {
+  font-size: 15px;
+  padding: 6px 14px;
+}
+
+#sent {
+  color: #666;
+  font-size: 13px;
+}

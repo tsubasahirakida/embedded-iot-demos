@@ -1,0 +1,12 @@
+<mujoco>
+  <option timestep="0.001"/>
+  <worldbody>
+    <body pos="0 0 1">
+      <joint name="shoulder" type="hinge" axis="0 -1 0" damping="0.1"/>
+      <geom type="capsule" fromto="0 0 0 0.4 0 0" size="0.03" mass="1"/>
+    </body>
+  </worldbody>
+  <actuator>
+    <motor joint="shoulder"/>
+  </actuator>
+</mujoco>
