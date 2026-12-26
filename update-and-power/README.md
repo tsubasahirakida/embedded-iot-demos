@@ -4,6 +4,8 @@
 
 ## 準備（リポジトリのルートで）
 
+Python 3.12 以降が必要です。`python3 --version` で確かめてください。ここで作る仮想環境は、ほかの章でも使います。
+
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
